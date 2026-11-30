@@ -199,15 +199,6 @@
    "returned": ""
   },
   {
-   "id": "11330593299",
-   "name": "Aaron Stoehr",
-   "band": "Group 5",
-   "instrument": "Bass",
-   "belt": "Purple",
-   "left": "",
-   "returned": ""
-  },
-  {
    "id": "9130337864",
    "name": "Brandon Mickelson",
    "band": "Group 5",
@@ -586,15 +577,6 @@
    "returned": ""
   },
   {
-   "id": "9772940979",
-   "name": "Stuart Pimsler",
-   "band": "Group 11",
-   "instrument": "Sax, Alto",
-   "belt": "White",
-   "left": "",
-   "returned": ""
-  },
-  {
    "id": "9130339341",
    "name": "Charles Burdick",
    "band": "Group 12",
@@ -689,15 +671,6 @@
    "name": "Tom Henchal",
    "band": "Group 14",
    "instrument": "Trumpet",
-   "belt": "Purple",
-   "left": "",
-   "returned": ""
-  },
-  {
-   "id": "13312072768",
-   "name": "Brenda Varda",
-   "band": "Group 15",
-   "instrument": "Voice",
    "belt": "Purple",
    "left": "",
    "returned": ""
@@ -870,6 +843,15 @@
    "band": "Group 18",
    "instrument": "Bass",
    "belt": "Blue",
+   "left": "",
+   "returned": ""
+  },
+  {
+   "id": "13679557818",
+   "name": "Bernard Wollenberg",
+   "band": "Group 18",
+   "instrument": "",
+   "belt": "",
    "left": "",
    "returned": ""
   },
@@ -1451,5 +1433,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "November 29, 2026"
+ "stamp": "November 30, 2026"
 }
