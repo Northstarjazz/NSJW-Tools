@@ -106,6 +106,14 @@
    "program": ""
   },
   {
+   "id": "13578529637",
+   "name": "Corinne Steffens",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Drums",
+   "program": "Ensemble, Private Lessons, Clinics"
+  },
+  {
    "id": "11333848840",
    "name": "Craig Rodine",
    "status": "Qualified",
@@ -266,6 +274,14 @@
    "program": "Ensemble"
   },
   {
+   "id": "13702451740",
+   "name": "Justin Brink",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Private Lessons"
+  },
+  {
    "id": "13202909581",
    "name": "Kevin Peña",
    "status": "Qualified",
@@ -402,6 +418,14 @@
    "program": ""
   },
   {
+   "id": "13670004748",
+   "name": "Stephanie Konadu-Acheampong",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Voice",
+   "program": "Private Lessons"
+  },
+  {
    "id": "13531786463",
    "name": "Steve ADAMSGREEN",
    "status": "Qualified",
@@ -434,5 +458,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 3, 2026"
+ "stamp": "December 4, 2026"
 }
