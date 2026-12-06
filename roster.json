@@ -170,6 +170,14 @@
    "program": "Ensemble"
   },
   {
+   "id": "13723785418",
+   "name": "ERIK SANTO",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Alto Sax",
+   "program": "Foundations of Jazz"
+  },
+  {
    "id": "12496890223",
    "name": "Eva Bacmeister",
    "status": "Qualified",
@@ -184,6 +192,14 @@
    "section": "Qualified",
    "instrument": "Guitar",
    "program": "Ensemble"
+  },
+  {
+   "id": "13723811088",
+   "name": "Faith Hlavac",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Voice",
+   "program": "Jazz Singers Playground"
   },
   {
    "id": "9130338251",
@@ -458,5 +474,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 5, 2026"
+ "stamp": "December 6, 2026"
 }
