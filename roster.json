@@ -18,6 +18,22 @@
    "program": "Ensemble, Foundations of Jazz"
   },
   {
+   "id": "18007259028",
+   "name": "Allie Gilbert",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Foundations of Jazz, Ensemble"
+  },
+  {
+   "id": "13502925022",
+   "name": "Allison Reiner",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Tenor Sax",
+   "program": "Ensemble, Clinics"
+  },
+  {
    "id": "13562503750",
    "name": "Andy Walsh",
    "status": "Qualified",
@@ -39,6 +55,14 @@
    "status": "Qualified",
    "section": "Qualified",
    "instrument": "Drums",
+   "program": "Ensemble"
+  },
+  {
+   "id": "13723881581",
+   "name": "Ben Moats",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Clarinet",
    "program": "Ensemble"
   },
   {
@@ -72,6 +96,14 @@
    "section": "Qualified",
    "instrument": "Guitar",
    "program": "Ensemble, Private Lessons, Clinics"
+  },
+  {
+   "id": "12328248085",
+   "name": "Cathleen (Cathy) Gempeler",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Ensemble"
   },
   {
    "id": "10019108740",
@@ -210,12 +242,28 @@
    "program": ""
   },
   {
+   "id": "10019109025",
+   "name": "Gabriel Ewig",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Ensemble, Clinics"
+  },
+  {
    "id": "12462307317",
    "name": "Gregory Olson",
    "status": "Qualified",
    "section": "Qualified",
    "instrument": "",
    "program": ""
+  },
+  {
+   "id": "13530806633",
+   "name": "Jack Taylor",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Tenor Sax, Alto Sax, Soprano Sax",
+   "program": "Ensemble, Clinics"
   },
   {
    "id": "11339475761",
@@ -248,6 +296,14 @@
    "section": "Qualified",
    "instrument": "Voice, Piano",
    "program": "Private Lessons"
+  },
+  {
+   "id": "9130338694",
+   "name": "Jeff Wood",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Trombone, Piano",
+   "program": "Foundations of Jazz, Ensemble"
   },
   {
    "id": "10617613667",
@@ -298,6 +354,14 @@
    "program": "Private Lessons"
   },
   {
+   "id": "10721450533",
+   "name": "Katie Bloome",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Sax",
+   "program": "Ensemble, Private Lessons, Clinics, Foundations of Jazz"
+  },
+  {
    "id": "13202909581",
    "name": "Kevin Peña",
    "status": "Qualified",
@@ -322,6 +386,22 @@
    "program": "Jazz Singers Playground"
   },
   {
+   "id": "13553398895",
+   "name": "Mark Chergosky",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Bass",
+   "program": "Ensemble"
+  },
+  {
+   "id": "13497451704",
+   "name": "Matt Pahl",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Alto Sax",
+   "program": "Ensemble, Clinics"
+  },
+  {
    "id": "9130337437",
    "name": "Max D'Astolfo",
    "status": "Qualified",
@@ -336,6 +416,14 @@
    "section": "Qualified",
    "instrument": "",
    "program": "Jazz Singers Playground, Private Lessons"
+  },
+  {
+   "id": "10888460830",
+   "name": "Melissa Steele",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Voice, Piano",
+   "program": "Ensemble, Clinics"
   },
   {
    "id": "9942717148",
@@ -370,6 +458,30 @@
    "program": "Ensemble, Private Lessons"
   },
   {
+   "id": "13508893712",
+   "name": "Pilar Jones",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Alto Sax",
+   "program": "Ensemble"
+  },
+  {
+   "id": "12857852295",
+   "name": "Preston Cummins",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Bari Sax",
+   "program": "Ensemble"
+  },
+  {
+   "id": "10019108919",
+   "name": "Richard Brody",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Ensemble, Private Lessons, Clinics"
+  },
+  {
    "id": "13515875928",
    "name": "Riley Cutright",
    "status": "Qualified",
@@ -394,6 +506,22 @@
    "program": "Foundations of Jazz Guitar"
   },
   {
+   "id": "13365264575",
+   "name": "Ross Resley",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Bari Sax",
+   "program": "Ensemble, Private Lessons, Clinics"
+  },
+  {
+   "id": "11138591563",
+   "name": "Ryan Pedersen",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Foundations of Jazz, Private Lessons, Ensemble"
+  },
+  {
    "id": "11323328768",
    "name": "Sally Patrick",
    "status": "Qualified",
@@ -416,6 +544,14 @@
    "section": "Qualified",
    "instrument": "Piano",
    "program": "Ensemble, Clinics"
+  },
+  {
+   "id": "10052124871",
+   "name": "Seamus McNamara",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Clarinet",
+   "program": "Ensemble"
   },
   {
    "id": "13318718721",
@@ -474,5 +610,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 6, 2026"
+ "stamp": "December 7, 2026"
 }
