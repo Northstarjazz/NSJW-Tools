@@ -250,6 +250,14 @@
    "program": "Ensemble, Clinics"
   },
   {
+   "id": "13578049593",
+   "name": "Gary Miller",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Bass",
+   "program": "Ensemble, Foundations of Jazz"
+  },
+  {
    "id": "12462307317",
    "name": "Gregory Olson",
    "status": "Qualified",
@@ -392,6 +400,14 @@
    "section": "Qualified",
    "instrument": "Bass",
    "program": "Ensemble"
+  },
+  {
+   "id": "13238645564",
+   "name": "Mark Pedigo",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "",
+   "program": ""
   },
   {
    "id": "13497451704",
@@ -610,5 +626,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 9, 2026"
+ "stamp": "December 10, 2026"
 }
