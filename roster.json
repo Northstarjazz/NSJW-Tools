@@ -90,6 +90,14 @@
    "program": "Ensemble"
   },
   {
+   "id": "13763585770",
+   "name": "Brian Lewis-Jones",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Trombone",
+   "program": "Ensemble"
+  },
+  {
    "id": "13499245929",
    "name": "Bryce Cruey",
    "status": "Qualified",
@@ -626,5 +634,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 11, 2026"
+ "stamp": "December 12, 2026"
 }
