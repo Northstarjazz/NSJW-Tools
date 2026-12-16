@@ -2,14 +2,6 @@
  "members": [],
  "leads": [
   {
-   "id": "13500457428",
-   "name": "Adam Sage",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Bass",
-   "program": "Ensemble"
-  },
-  {
    "id": "10662826952",
    "name": "Al (Donald) Lieffort",
    "status": "Qualified",
@@ -66,28 +58,12 @@
    "program": "Ensemble"
   },
   {
-   "id": "9130338912",
-   "name": "Bernard Wollenberg",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Piano",
-   "program": "Ensemble"
-  },
-  {
    "id": "9130339410",
    "name": "Bill O'Donnell",
    "status": "Qualified",
    "section": "Qualified",
    "instrument": "Drums",
    "program": "Ensemble, Clinics"
-  },
-  {
-   "id": "13238633654",
-   "name": "Brent Schumacher",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "",
-   "program": "Ensemble"
   },
   {
    "id": "13763585770",
@@ -104,14 +80,6 @@
    "section": "Qualified",
    "instrument": "Guitar",
    "program": "Ensemble, Private Lessons, Clinics"
-  },
-  {
-   "id": "12328248085",
-   "name": "Cathleen (Cathy) Gempeler",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Piano",
-   "program": "Ensemble"
   },
   {
    "id": "10019108740",
@@ -162,28 +130,12 @@
    "program": "Ensemble"
   },
   {
-   "id": "12982940026",
-   "name": "Curt Shellum",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Piano",
-   "program": "Ensemble"
-  },
-  {
    "id": "13316719086",
    "name": "Daniel Boe",
    "status": "Qualified",
    "section": "Qualified",
    "instrument": "Piano",
    "program": "Foundations of Jazz"
-  },
-  {
-   "id": "11729230383",
-   "name": "Dave Rengel",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Bass",
-   "program": "Ensemble"
   },
   {
    "id": "13022736965",
@@ -248,14 +200,6 @@
    "section": "Qualified",
    "instrument": "Bass",
    "program": ""
-  },
-  {
-   "id": "10019109025",
-   "name": "Gabriel Ewig",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Piano",
-   "program": "Ensemble, Clinics"
   },
   {
    "id": "13578049593",
@@ -410,14 +354,6 @@
    "program": "Ensemble"
   },
   {
-   "id": "13238645564",
-   "name": "Mark Pedigo",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "",
-   "program": ""
-  },
-  {
    "id": "13497451704",
    "name": "Matt Pahl",
    "status": "Qualified",
@@ -432,14 +368,6 @@
    "section": "Qualified",
    "instrument": "Piano",
    "program": "Foundations of Jazz, Ensemble"
-  },
-  {
-   "id": "12565528423",
-   "name": "Megan Fitterman",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "",
-   "program": "Jazz Singers Playground, Private Lessons"
   },
   {
    "id": "10888460830",
@@ -512,14 +440,6 @@
    "section": "Qualified",
    "instrument": "Voice",
    "program": "Jazz Singers Playground, Private Lessons"
-  },
-  {
-   "id": "13551878733",
-   "name": "Rob Kocher",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Trumpet",
-   "program": "Ensemble"
   },
   {
    "id": "13320595424",
