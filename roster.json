@@ -130,6 +130,14 @@
    "program": "Ensemble"
   },
   {
+   "id": "13346145211",
+   "name": "Cy Dodson",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Guitar",
+   "program": "Ensemble, Private Lessons, Clinics"
+  },
+  {
    "id": "13316719086",
    "name": "Daniel Boe",
    "status": "Qualified",
@@ -214,8 +222,8 @@
    "name": "Gregory Olson",
    "status": "Qualified",
    "section": "Qualified",
-   "instrument": "",
-   "program": ""
+   "instrument": "Piano",
+   "program": "Ensemble"
   },
   {
    "id": "13530806633",
@@ -264,6 +272,14 @@
    "section": "Qualified",
    "instrument": "Trombone, Piano",
    "program": "Foundations of Jazz, Ensemble"
+  },
+  {
+   "id": "9130339240",
+   "name": "Joe Davis",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Tenor Sax",
+   "program": "Ensemble"
   },
   {
    "id": "10617613667",
@@ -330,6 +346,14 @@
    "program": "Private Lessons"
   },
   {
+   "id": "13803316412",
+   "name": "Lillian Lee",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Guitar",
+   "program": "Ensemble"
+  },
+  {
    "id": "12507872532",
    "name": "Lisa Anderson",
    "status": "Qualified",
@@ -344,6 +368,14 @@
    "section": "Qualified",
    "instrument": "Voice",
    "program": "Jazz Singers Playground"
+  },
+  {
+   "id": "13780521825",
+   "name": "Marc Hillmyer",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Guitar",
+   "program": "Ensemble"
   },
   {
    "id": "13553398895",
@@ -474,6 +506,14 @@
    "program": "Jazz Singers Playground, Private Lessons"
   },
   {
+   "id": "12599741974",
+   "name": "Saulaman Schlegel",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Ensemble, Private Lessons, Clinics"
+  },
+  {
    "id": "10993149010",
    "name": "SCOTT MAREK",
    "status": "Qualified",
@@ -554,5 +594,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 16, 2026"
+ "stamp": "December 17, 2026"
 }
