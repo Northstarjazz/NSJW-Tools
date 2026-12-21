@@ -42,6 +42,14 @@
    "program": "Jazz Singers Playground"
   },
   {
+   "id": "13833733554",
+   "name": "Barry Kleider",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Clarinet",
+   "program": "Foundations of Jazz"
+  },
+  {
    "id": "13437235358",
    "name": "Ben Goodwin",
    "status": "Qualified",
@@ -144,6 +152,14 @@
    "section": "Qualified",
    "instrument": "Piano",
    "program": "Foundations of Jazz"
+  },
+  {
+   "id": "13816756500",
+   "name": "David Jarnstrom",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Drums",
+   "program": "Ensemble, Foundations of Jazz, Private Lessons"
   },
   {
    "id": "13022736965",
@@ -264,14 +280,6 @@
    "section": "Qualified",
    "instrument": "Voice, Piano",
    "program": "Private Lessons"
-  },
-  {
-   "id": "9130338694",
-   "name": "Jeff Wood",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Trombone, Piano",
-   "program": "Foundations of Jazz, Ensemble"
   },
   {
    "id": "9130339240",
@@ -458,14 +466,6 @@
    "program": "Ensemble"
   },
   {
-   "id": "10019108919",
-   "name": "Richard Brody",
-   "status": "Qualified",
-   "section": "Qualified",
-   "instrument": "Piano",
-   "program": "Ensemble, Private Lessons, Clinics"
-  },
-  {
    "id": "13515875928",
    "name": "Riley Cutright",
    "status": "Qualified",
@@ -570,6 +570,14 @@
    "program": "Ensemble"
   },
   {
+   "id": "9130337445",
+   "name": "Steve Forest",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Guitar, Bass",
+   "program": "Ensemble, Private Lessons"
+  },
+  {
    "id": "12968116628",
    "name": "Tessa Westlund",
    "status": "Qualified",
@@ -594,5 +602,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 20, 2026"
+ "stamp": "December 21, 2026"
 }
