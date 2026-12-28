@@ -226,6 +226,14 @@
    "program": ""
   },
   {
+   "id": "13820527422",
+   "name": "Gabriel Ewig",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Ensemble"
+  },
+  {
    "id": "13578049593",
    "name": "Gary Miller",
    "status": "Qualified",
@@ -586,6 +594,14 @@
    "program": "Jazz Singers Playground"
   },
   {
+   "id": "13846547793",
+   "name": "Tony Ruccolo",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Bass",
+   "program": "Ensemble, Private Lessons"
+  },
+  {
    "id": "12720840077",
    "name": "Ty Wilson",
    "status": "Qualified",
@@ -602,5 +618,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 27, 2026"
+ "stamp": "December 28, 2026"
 }
