@@ -10,6 +10,14 @@
    "program": "Ensemble, Foundations of Jazz"
   },
   {
+   "id": "13890152095",
+   "name": "Alice O'Brien",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Piano",
+   "program": "Foundations of Jazz"
+  },
+  {
    "id": "18007259028",
    "name": "Allie Gilbert",
    "status": "Qualified",
@@ -176,6 +184,14 @@
    "section": "Qualified",
    "instrument": "Piano",
    "program": "Private Lessons, Ensemble"
+  },
+  {
+   "id": "13869795632",
+   "name": "Elsa Caldie",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Flute",
+   "program": "Ensemble"
   },
   {
    "id": "9130339982",
@@ -482,6 +498,14 @@
    "program": "Jazz Singers Playground, Private Lessons"
   },
   {
+   "id": "11450109384",
+   "name": "Rob Hanson",
+   "status": "Qualified",
+   "section": "Qualified",
+   "instrument": "Guitar",
+   "program": "Private Lessons"
+  },
+  {
    "id": "13320595424",
    "name": "Robert Wehling",
    "status": "Qualified",
@@ -618,5 +642,5 @@
    "program": "Jazz Singers Playground"
   }
  ],
- "stamp": "December 30, 2026"
+ "stamp": "December 31, 2026"
 }
